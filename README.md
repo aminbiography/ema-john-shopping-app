@@ -91,8 +91,11 @@ To practice React-based application development, explore e-commerce interface co
 
 ---
 
-## Author 
+## Author
+
 **Mohammad Aminul Islam**
+
+GitHub: [aminbiography](https://github.com/aminbiography/)
 
 ---
 
