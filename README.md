@@ -1,3 +1,10 @@
+<p align="center">
+  <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-15-skyblue?style=for-the-badge" alt="aminbiography | Repository No. 15">
+  <img src="https://img.shields.io/badge/Development-PDF%20Design%20to%20Code-purple?style=for-the-badge" alt="PDF Design to Code">
+</p>
+
+---
+
 **Live link:** https://lighthearted-entremet-16707e.netlify.app
   
 ---  
