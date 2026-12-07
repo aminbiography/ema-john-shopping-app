@@ -100,3 +100,236 @@ GitHub: [aminbiography](https://github.com/aminbiography/)
 ---
 
 #EmaJohn #ShoppingApp #Ecommerce #React #ReactJS #JavaScript #Vite #ReactRouter #LocalForage #FontAwesome #HTML5 #CSS3 #FrontendDevelopment #WebDevelopment #OnlineShopping
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Ema John Shopping App
+
+A React-based shopping application built with JavaScript, React, and Vite.
+
+## Live Website
+
+[Visit Ema John Shopping App](https://lighthearted-entremet-16707e.netlify.app/)
+
+## Project Overview
+
+Ema John Shopping App is a frontend shopping application designed to provide a user-friendly online shopping experience. It uses reusable React components, organized application assets, and supporting utilities.
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+- React
+- Vite
+- React Router
+- npm
+
+## Project Screenshots
+
+### Shopping App – Shop Home Page
+
+![Ema John Shopping App Shop Home Page](https://raw.githubusercontent.com/aminbiography/ema-john-shopping-app/refs/heads/main/View-Guided-Design-Ema-John-Shopping-App-Shop-Home-Page.png)
+
+[View Shop Home Page Design](https://raw.githubusercontent.com/aminbiography/ema-john-shopping-app/refs/heads/main/View-Guided-Design-Ema-John-Shopping-App-Shop-Home-Page.png)
+
+### Shopping App – Order Page
+
+![Ema John Shopping App Order Page](https://raw.githubusercontent.com/aminbiography/ema-john-shopping-app/refs/heads/main/View-Guided-Design-Ema-John-Shopping-App-Order-Page.png)
+
+[View Order Page Design](https://raw.githubusercontent.com/aminbiography/ema-john-shopping-app/refs/heads/main/View-Guided-Design-Ema-John-Shopping-App-Order-Page.png)
+
+## Complete Working Tree
+
+```text
+Working Tree/
+│
+├── node_modules/
+│   ├── .bin/
+│   ├── .vite/
+│   │   └── deps/
+│   ├── @ampproject/
+│   │   └── remapping/
+│   ├── @babel/
+│   ├── @esbuild/
+│   │   └── win32-x64/
+│   ├── @fortawesome/
+│   ├── @jridgewell/
+│   ├── @remix-run/
+│   │   └── router/
+│   ├── @types/
+│   ├── @vitejs/
+│   │   └── plugin-react/
+│   ├── ansi-styles/
+│   ├── browserslist/
+│   ├── caniuse-lite/
+│   ├── chalk/
+│   ├── color-convert/
+│   ├── color-name/
+│   ├── convert-source-map/
+│   ├── csstype/
+│   ├── debug/
+│   ├── electron-to-chromium/
+│   ├── esbuild/
+│   ├── escalade/
+│   ├── escape-string-regexp/
+│   ├── function-bind/
+│   ├── gensync/
+│   ├── globals/
+│   ├── has-flag/
+│   ├── has/
+│   ├── immediate/
+│   ├── is-core-module/
+│   ├── js-tokens/
+│   ├── jsesc/
+│   ├── json5/
+│   ├── lie/
+│   ├── localforage/
+│   ├── loose-envify/
+│   ├── lru-cache/
+│   ├── magic-string/
+│   ├── match-sorter/
+│   ├── ms/
+│   ├── nanoid/
+│   ├── node-releases/
+│   ├── object-assign/
+│   ├── object-path/
+│   ├── path-parse/
+│   ├── picocolors/
+│   ├── postcss/
+│   ├── prop-types/
+│   ├── react-dom/
+│   ├── react-is/
+│   ├── react-refresh/
+│   ├── react-router-dom/
+│   ├── react-router/
+│   ├── react/
+│   ├── regenerator-runtime/
+│   ├── remove-accents/
+│   ├── resolve/
+│   ├── rollup/
+│   ├── scheduler/
+│   ├── semver/
+│   ├── sort-by/
+│   ├── source-map-js/
+│   ├── supports-color/
+│   ├── supports-preserve-symlinks-flag/
+│   ├── to-fast-properties/
+│   ├── update-browserslist-db/
+│   ├── vite/
+│   └── yallist/
+│
+├── .package-lock.json
+│
+├── public/
+│   ├── favicon.ico
+│   └── products.json
+│
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── fakeData/
+│   ├── images/
+│   ├── loaders/
+│   ├── utilities/
+│   ├── App.css
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+│
+├── README.md
+├── View-Guided-Design-Ema-John-Shopping-App-Order-Page.pdf
+├── View-Guided-Design-Ema-John-Shopping-App-Order-Page.png
+├── View-Guided-Design-Ema-John-Shopping-App-Shop-Home-Page-1.png
+├── View-Guided-Design-Ema-John-Shopping-App-Shop-Home-Page.png
+├── View-Guided-Design-Ema-John-Shopping-App.pdf
+├── index.html
+├── package-lock.json
+├── package.json
+└── vite.config.js
+```
+
+## Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone <your-repository-url>
+```
+
+### 2. Navigate to the Project Directory
+
+```bash
+cd Working-Tree
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the Development Server
+
+```bash
+npm run dev
+```
+
+Open the local development URL provided by Vite, usually:
+
+```text
+http://localhost:5173/
+```
+
+## Build for Production
+
+```bash
+npm run build
+```
+
+Preview the production build locally:
+
+```bash
+npm run preview
+```
+
+## Design References
+
+The project includes PDF and PNG design references for:
+
+- Shopping App Shop Home Page
+- Shopping App Order Page
+
+## Live Deployment
+
+[https://lighthearted-entremet-16707e.netlify.app/](https://lighthearted-entremet-16707e.netlify.app/)
+
+## Author
+
+**Mohammad Aminul Islam (Amein)**
+
+## License
+
+This project is intended for educational and portfolio purposes.
